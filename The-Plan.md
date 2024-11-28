@@ -1,9 +1,9 @@
 # The Criteria
-- Database (SQLAlchemy)
+- Database
 - Backend (Python flask)
 - Frontend (Java)
 ## Integration
-- setup all the different parts for working together
+- setup all the different parts so that they work together
 ## Database
 - recipe
 - recipe_ingredient

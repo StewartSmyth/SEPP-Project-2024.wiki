@@ -16,8 +16,7 @@
 - recipes that include at least one owned ingredient
 - all ingredients which are in the fridge
 - which ingredients are used by which recipes
-- runs whenever the recipe suggestion page is opened only if the ingredients in the fridge are different from the cached ingredients
-- which is stored in the memcache
+- runs whenever the recipe suggestion page is opened or a button is clicked
 ### the other backend job
 - function accessible to specific SSH Admins to add new recipes
 - inputting: name, ingredients, link and cooking time

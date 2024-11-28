@@ -1,6 +1,6 @@
 # The Criteria
-- Database
-- Backend (Python flask)
+- Database (MySQL)
+- Backend (Python flask, SQLAlchemy)
 - Frontend (Java)
 ## Integration
 - setup all the different parts so that they work together

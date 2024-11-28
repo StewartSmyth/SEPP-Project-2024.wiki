@@ -9,6 +9,7 @@
 - recipe_ingredient
 - ingredient
 - house_ingredient
+- Querying database
 
 ## Backend
 ### "the backend job"

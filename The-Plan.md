@@ -2,7 +2,8 @@
 - Database (SQLAlchemy)
 - Backend (Python flask)
 - Frontend (Java)
-
+## Integration
+- setup all the different things for working together
 ## Database
 - recipe
 - recipe_ingredient
@@ -23,17 +24,16 @@
 - via cmd interface
 
 ## Frontend
-### searching
+### Searching
 - Text box
 - Button for searching
 - if the button is pressed it only shows the recipes which exactly contain the string in the text box
 - only includes recipes which have up to the number of missing ingredients as are in the number input
-### filtering
+### Filtering
 - Number input for missing ingredients
 - Drop down with a button for each ingredient 
-### table
+### Table
 - row for each recipe displaying the name, ingredients, time and a link
 - ingredients in the fridge are green, red otherwise
-### sorting
+### Sorting
 - sorted by how many missing ingredients there are
-- 

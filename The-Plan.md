@@ -3,7 +3,15 @@
 - Backend (Python flask, SQLAlchemy)
 - Frontend (Java)
 ## Integration
-- setup all the different parts so that they work together
+- initial setup
+## Software Engineering
+- Version Control (done by using git)
+- Build automation
+- Testing
+- Continuous integration (Github actions)
+- Continuous deployment
+- Containerisation
+- Observability (hasn't gone through yet)
 ## Database
 - recipe
 - recipe_ingredient

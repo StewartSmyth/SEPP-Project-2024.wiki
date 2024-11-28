@@ -1,0 +1,39 @@
+# The Criteria
+- Database (SQLAlchemy)
+- Backend (Python flask)
+- Frontend (Java)
+
+# Database
+- recipe
+- recipe_ingredient
+- ingredient
+- house_ingredient
+
+# Backend
+## "the backend job"
+- collects:
+- recipes that include at least one owned ingredient
+- all ingredients which are in the fridge
+- which ingredients are used by which recipes
+- runs whenever the recipe suggestion page is opened only if the ingredients in the fridge are different from the cached ingredients
+- which is stored in the memcache
+## the other backend job
+- function accessible to specific SSH Admins to add new recipes
+- inputting: name, ingredients, link and cooking time
+- via cmd interface
+
+# Frontend
+## searching
+- Text box
+- Button for searching
+- if the button is pressed it only shows the recipes which exactly contain the string in the text box
+- only includes recipes which have up to the number of missing ingredients as are in the number input
+## filtering
+- Number input for missing ingredients
+- Drop down with a button for each ingredient 
+## table
+- row for each recipe displaying the name, ingredients, time and a link
+- ingredients in the fridge are green, red otherwise
+## sorting
+- sorted by how many missing ingredients there are
+- 

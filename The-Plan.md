@@ -3,7 +3,7 @@
 - Backend (Python flask)
 - Frontend (Java)
 ## Integration
-- setup all the different things for working together
+- setup all the different parts for working together
 ## Database
 - recipe
 - recipe_ingredient

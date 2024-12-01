@@ -20,11 +20,11 @@
 - Querying database
 
 ## Backend
-### "the backend job"
+### Backend Job 1
 - collects:
-- recipes that include at least one owned ingredient
-- all ingredients which are in the fridge
-- which ingredients are used by which recipes
+- -recipes that include at least one owned ingredient
+- -all ingredients which are in the fridge
+- -which ingredients are used by which recipes
 - runs whenever the recipe suggestion page is opened or a button is clicked
 ### the other backend job
 - function accessible to specific SSH Admins to add new recipes
